@@ -1,0 +1,20 @@
+[build]
+  command = "npm run build:client"
+  functions = "netlify/functions"
+  publish = "dist/spa"
+
+[functions]
+  node_bundler = "esbuild"
+
+[build.environment]
+  NODE_ENV = "production"
+  # Set the following environment variables in Netlify dashboard (do NOT commit secrets to the repo):
+  # SUPABASE_URL = "https://xxxx.supabase.co"
+  # SUPABASE_SERVICE_ROLE_KEY = "<your-service-role-key>"
+  # JWT_SECRET = "<strong-jwt-secret>"
+
+[[redirects]]
+  force = true
+  from = "/api/*"
+  status = 200
+  to = "/.netlify/functions/api/:splat"

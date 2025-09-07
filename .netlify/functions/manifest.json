@@ -1,0 +1,1 @@
+{"functions":[{"bundler":"esbuild","buildData":{},"mainFile":"C:\\Users\\user\\Downloads\\Test\\netlify\\functions\\api.ts","name":"api","priority":10,"runtimeVersion":"nodejs22.x","path":"C:\\Users\\user\\Downloads\\Test\\.netlify\\functions\\api.zip","runtime":"js"}],"system":{"arch":"x64","platform":"win32"},"timestamp":1757227466916,"version":1}
